@@ -69,6 +69,8 @@ The filtered books might be returned as a JSON object instead of an array becaus
 7. Postman - Combined filters
 8. Postman - Database working response
 9. Postman - Database connection error
+![alt text](<screenshot/Screenshot (48).png>)
+![alt text](<screenshot/Screenshot (49).png>)
 
 ## Conclusion
 
