@@ -60,18 +60,16 @@ The filtered books might be returned as a JSON object instead of an array becaus
 
 ## Screenshots
 
-1. JSONLint valid result
-2. Catalog PHP working page
-3. Catalog PHP invalid JSON message
-4. Postman - All books
-5. Postman - Poetry filter
-6. Postman - Available filter
-7. Postman - Combined filters
-8. Postman - Database working response
-9. Postman - Database connection error
-![alt text](<screenshot/Screenshot (48).png>)
-![alt text](<screenshot/Screenshot (49).png>)
-
+1. ![Fixed JSON](screenshot/Screenshot (48).png)
+2. ![books json](<screenshot/Screenshot (50).png>)
+3. ![json validator](<screenshot/Screenshot (51).png>)
+4. ![json validator](<screenshot/Screenshot (52).png>)
+5. ![git working](<screenshot/Screenshot (53).png>)
+6. ![git working](<screenshot/Screenshot (54).png>)
+7. ![pretty-print](<screenshot/Screenshot (55).png>)
+8. ![git working](<screenshot/Screenshot (56).png>)
+9. ![git error work](<screenshot/Screenshot (57).png>)
+10. ![git/xampp](<screenshot/Screenshot (58).png>)
 ## Conclusion
 
 This activity helped me understand how JSON,
